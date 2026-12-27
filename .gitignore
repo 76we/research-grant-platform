@@ -18,8 +18,9 @@ application-local.properties
 *.pem
 *.key
 
-# 本地数据库密码脚本（严禁提交）
+# 本地数据库密码脚本与 HTTP 调试文件（严禁提交）
 sql/99_local_password.sql
+http/
 
 # 日志与临时文件
 *.log
