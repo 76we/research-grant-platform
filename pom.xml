@@ -21,10 +21,10 @@
         <java.version>17</java.version>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <spring-boot.version>3.4.5</spring-boot.version>
+        <spring-boot.version>3.4.7</spring-boot.version>
         <mybatis-plus.version>3.5.18</mybatis-plus.version>
         <jjwt.version>0.12.6</jjwt.version>
-        <springdoc.version>2.9.0</springdoc.version>
+        <springdoc.version>2.8.6</springdoc.version>
         <easyexcel.version>3.3.4</easyexcel.version>
     </properties>
 

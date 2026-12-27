@@ -1,0 +1,9 @@
+spring:
+  config:
+    import: optional:classpath:application-common.yml
+  application:
+    name: grant-app
+server:
+  port: 8080
+  servlet:
+    context-path: /GrantApp
