@@ -104,7 +104,8 @@ public class AuthBiz {
                 .map(SysMenu::getPerm)
                 .filter(Objects::nonNull)
                 .collect(Collectors.toSet());
-        sessionService.save(user.getId(), new SessionInfo(curRole.getId(), curRole.getCode(), perms, menus));
+        sessionService.save(user.getId(), new SessionInfo(user.getId(), user.getDeptId(),
+                curRole.getId(), curRole.getCode(), perms, menus));
 
         String token = jwtProvider.create(user.getId());
         return new LoginVO(token,

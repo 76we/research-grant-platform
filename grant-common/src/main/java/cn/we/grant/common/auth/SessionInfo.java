@@ -6,6 +6,8 @@ import java.util.List;
 import java.util.Set;
 
 public record SessionInfo(
+        Long uid,
+        Long deptId,
         Long curRoleId,
         String curRoleCode,
         Set<String> perms,
